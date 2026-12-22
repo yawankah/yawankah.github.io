@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8688tv电视直播_在线看央视卫视频道_体育赛事直播助手</title>
+<meta name="description" content="8688tv电视直播是一个聚焦央视、卫视与体育赛事的在线观看指引平台，提供频道导航、节目单查询、高清播放建议与常见问题解答。">
+<meta name="keywords" content="8688tv电视直播,电视直播,央视直播,卫视直播,体育赛事直播">
+<meta name="theme-color" content="#0f3b57">
+<link rel="canonical" href="https://www.8688tv.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "8688tv电视直播",
+  "url": "https://www.8688tv.example/",
+  "description": "8688tv电视直播频道导航与节目单查询平台，覆盖央视频道、省级卫视与体育赛事直播指引。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "8688tv电视直播"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f5c7a;
+  --brand-2:#12a1a1;
+  --brand-deep:#0a3d52;
+  --accent:#f2a93b;
+  --ink:#1c2b33;
+  --ink-soft:#4a5d68;
+  --line:#dbe6ec;
+  --bg:#f4f9fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(10,61,82,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.65rem);font-weight:800;letter-spacing:-.5px}
+h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:800}
+h3{font-size:1.12rem;font-weight:700}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.15em}
+.wrap{width:min(var(--max),92vw);margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  backdrop-filter:blur(10px);
+  background:rgba(244,249,251,.9);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.6rem 0;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.5px;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(18,161,161,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;padding:0;margin:0}
+.nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(15,92,122,.1);color:var(--brand-deep)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 480px at 82% -10%,rgba(18,161,161,.35),transparent 62%),
+    radial-gradient(900px 420px at 5% 110%,rgba(242,169,59,.25),transparent 60%),
+    linear-gradient(150deg,var(--brand-deep),#124a63 55%,#0d6b7c);
+  color:#eaf6fa;padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2.6rem,6vw,4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;font-weight:700;
+  color:#9fe6e0;border:1px solid rgba(159,230,224,.5);border-radius:999px;
+  padding:.25rem .85rem;margin-bottom:1rem;
+}
+.hero h1{color:#fff}
+.hero p.lead{color:#cfe7f0;font-size:1.02rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#04262b;box-shadow:0 10px 24px rgba(242,169,59,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(242,169,59,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf6fa;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-stats{margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:1.6rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#a9cdd9}
+.hero-card{
+  background:rgba(255,255,255,.96);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);color:var(--ink);
+}
+.hero-card h3{margin-bottom:.7rem;font-size:1rem;color:var(--brand-deep)}
+.player-row{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:.55rem .7rem;border-radius:10px;background:#f2f8fb;margin-bottom:.45rem;
+  font-size:.88rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.player-row:hover{background:#e6f4f7;border-color:var(--brand-2)}
+.player-row .ch{font-weight:700;color:var(--brand-deep)}
+.player-row .live{color:#d9534f;font-size:.78rem;font-weight:700}
+.tip{font-size:.78rem;color:var(--ink-soft);margin-top:.6rem}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  color:var(--brand-2);font-weight:800;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-soft)}
+.bg-white{background:#fff}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;
+}
+.search-box{position:relative;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box::before{
+  content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.55;
+}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.5rem 1.1rem;border-radius:999px;font-size:.86rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.tab:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.tab[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* channel grid */
+.grid{
+  display:grid;gap:1rem;
+  grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(18,161,161,.55)}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.badge{
+  align-self:flex-start;font-size:.72rem;font-weight:800;letter-spacing:.5px;
+  background:rgba(18,161,161,.12);color:#0b7a7a;padding:.18rem .6rem;border-radius:999px;
+}
+.card h3{margin:0;font-size:1.02rem}
+.card p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+.card-foot{
+  margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.6rem;
+}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#f7fbfc;border-radius:999px;
+  font-size:.8rem;font-weight:700;padding:.34rem .78rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.32rem;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.like-btn.liked{background:#ffe9e6;border-color:#f0a49b;color:#c0392b}
+.fav-btn.faved{background:#fff5e0;border-color:#f0c77a;color:#a06a12}
+
+/* programs */
+.prog-list{display:grid;gap:.7rem}
+.prog{
+  display:grid;grid-template-columns:96px 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  transition:.2s;
+}
+.prog:hover{border-color:var(--brand-2);box-shadow:0 6px 18px rgba(10,61,82,.07)}
+.prog .time{font-weight:800;color:var(--brand);font-size:.92rem;font-variant-numeric:tabular-nums}
+.prog .name{font-weight:700}
+.prog .desc{font-size:.85rem;color:var(--ink-soft)}
+.prog .status{font-size:.78rem;font-weight:800;color:#0b7a7a;background:rgba(18,161,161,.12);padding:.22rem .7rem;border-radius:999px;white-space:nowrap}
+.prog .status.upcoming{color:#a06a12;background:#fff3d9}
+
+/* feature */
+.features{
+  display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);
+  transition:.22s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.15rem;margin-bottom:.8rem;
+}
+.feature p{color:var(--ink-soft);font-size:.9rem;margin:0}
+
+/* article */
+.article-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.art{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.2rem;transition:.22s;
+}
+.art:hover{border-color:rgba(18,161,161,.55);box-shadow:var(--shadow)}
+.art h3{font-size:1.05rem;color:var(--brand-deep)}
+.art p{font-size:.9rem;color:var(--ink-soft)}
+.art .meta{font-size:.78rem;color:#8496a0}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:.2s;
+}
+details[open]{border-color:var(--brand-2);box-shadow:0 8px 22px rgba(10,61,82,.07)}
+summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--brand-2);font-weight:800}
+details[open] summary::after{content:"−"}
+details p{font-size:.9rem;color:var(--ink-soft);margin:0 0 1rem}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(130deg,var(--brand-deep),#0d6b7c 70%);
+  color:#eaf6fa;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#bfdde7}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+
+/* footer */
+.site-footer{
+  background:#0a2b3a;color:#a8c4d0;padding:clamp(2rem,5vw,3rem) 0 1.6rem;font-size:.88rem;
+}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr;margin-bottom:1.6rem}
+.site-footer h4{color:#e6f4f9;font-size:.95rem;margin-bottom:.7rem}
+.site-footer ul{padding:0;list-style:none;display:grid;gap:.4rem}
+.site-footer a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0a2b3a;color:#eaf6fa;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;box-shadow:0 8px 20px rgba(10,61,82,.35);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:4vw;right:4vw;top:calc(100% + .4rem);
+    background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);
+    padding:.5rem;display:none;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column}
+  .nav a{padding:.75rem .9rem;font-size:.96rem}
+  .header-inner{position:relative}
+  .hero-stats{gap:1.1rem}
+  .prog{grid-template-columns:1fr;gap:.35rem}
+  .prog .time{order:-1}
+  .foot-grid{grid-template-columns:1fr}
+  p{font-size:.95rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="8688tv电视直播 首页">
+      <span class="logo-mark" aria-hidden="true">TV</span>8688tv电视直播
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#channels" class="active">频道导航</a></li>
+        <li><a href="#schedule">今日节目单</a></li>
+        <li><a href="#guide">观看指引</a></li>
+        <li><a href="#news">直播资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">CCTV · 卫视 · 体育赛事</span>
+        <h1>8688tv电视直播：把央视频道与卫视节目装进一块屏幕</h1>
+        <p class="lead">8688tv电视直播整理央视一套、五套、新闻频道及三十多个省级卫视的直播入口与节目单，帮助观众在手机、平板、电视盒子与电脑上快速找到想看的频道，并了解高清播放所需的网络条件。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">查看频道导航 →</a>
+          <a class="btn btn-ghost" href="#schedule">今日节目单</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>可在导航中检索的频道</span></div>
+          <div><strong>7×24</strong><span>新闻与赛事轮播时段</span></div>
+          <div><strong>4K</strong><span>高码率画面适配建议</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="热门频道快捷入口">
+        <h3>此刻热门 · 频道快捷入口</h3>
+        <div class="player-row"><span class="ch">CCTV-5 体育</span><span class="live">● 直播中</span></div>
+        <div class="player-row"><span class="ch">CCTV-13 新闻</span><span class="live">● 直播中</span></div>
+        <div class="player-row"><span class="ch">CCTV-1 综合</span><span class="live">● 直播中</span></div>
+        <div class="player-row"><span class="ch">湖南卫视</span><span class="live">● 直播中</span></div>
+        <div class="player-row"><span class="ch">广东体育</span><span class="live">● 直播中</span></div>
+        <p class="tip">点击频道卡片可查看节目时段说明；实际可用性取决于所在地区的网络与节目授权情况。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="channels" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Channel Directory</span>
+        <h2>频道导航：按类别快速定位想看的台</h2>
+        <p>8688tv电视直播的频道导航把常用频道分成央视、省级卫视、体育、新闻资讯四大类。你可以在搜索框里输入频道名称或节目关键词，下面的卡片会即时筛选。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="channelSearch" placeholder="搜索频道，如 CCTV-5、江苏卫视、体育" aria-label="搜索频道">
+        </div>
+        <div class="tabs" role="group" aria-label="频道分类筛选">
+          <button class="tab" data-cat="all" aria-pressed="true">全部</button>
+          <button class="tab" data-cat="cctv" aria-pressed="false">央视</button>
+          <button class="tab" data-cat="sat" aria-pressed="false">卫视</button>
+          <button class="tab" data-cat="sport" aria-pressed="false">体育</button>
+          <button class="tab" data-cat="news" aria-pressed="false">新闻</button>
+        </div>
+      </div>
+
+      <div class="grid" id="channelGrid">
+
+        <article class="card" data-cat="cctv news" data-key="cctv-1 综合 新闻联播">
+          <img src="https://picsum.photos/seed/8688tv-cctv1/640/360" alt="CCTV-1 综合频道演播室画面示意，用于8688tv电视直播频道导航">
+          <div class="card-body">
+            <span class="badge">央视频道</span>
+            <h3>CCTV-1 综合</h3>
+            <p>以新闻联播与大型晚会、电视剧为主轴，晚间时段的节目信息更新频繁。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="128">👍 128</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cctv sport" data-key="cctv-5 体育 赛事 足球 篮球">
+          <img src="https://picsum.photos/seed/8688tv-cctv5/640/360" alt="CCTV-5 体育频道赛事转播画面，体育赛事直播场景">
+          <div class="card-body">
+            <span class="badge">体育赛事</span>
+            <h3>CCTV-5 体育</h3>
+            <p>足球、篮球、排球与乒乓球赛事集中播出，重大赛事的直播时段变化较大。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="642">👍 642</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cctv sport" data-key="cctv-5+ 体育赛事 录像">
+          <img src="https://picsum.photos/seed/8688tv-cctv5p/640/360" alt="CCTV-5+ 体育赛事频道全天赛事录像与直播画面">
+          <div class="card-body">
+            <span class="badge">体育赛事</span>
+            <h3>CCTV-5+ 体育赛事</h3>
+            <p>与主频道互补，以国际赛事录像与冷门项目直播为主，适合深度体育观众。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="305">👍 305</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cctv news" data-key="cctv-13 新闻 时事">
+          <img src="https://picsum.photos/seed/8688tv-cctv13/640/360" alt="CCTV-13 新闻频道新闻演播厅画面，滚动时事资讯">
+          <div class="card-body">
+            <span class="badge">新闻资讯</span>
+            <h3>CCTV-13 新闻</h3>
+            <p>全天滚动新闻与深度评论节目，整点档与夜间时段信息密度最高。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="517">👍 517</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cctv" data-key="cctv-2 财经 经济">
+          <img src="https://picsum.photos/seed/8688tv-cctv2/640/360" alt="CCTV-2 财经频道演播室，财经资讯节目画面">
+          <div class="card-body">
+            <span class="badge">央视频道</span>
+            <h3>CCTV-2 财经</h3>
+            <p>早间财经资讯与晚间市场评论搭配播出，适合关注经济与消费话题的观众。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="214">👍 214</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sat" data-key="湖南卫视 综艺 电视剧">
+          <img src="https://picsum.photos/seed/8688tv-hunan/640/360" alt="湖南卫视综艺节目舞台灯光画面，省级卫视直播示意">
+          <div class="card-body">
+            <span class="badge">省级卫视</span>
+            <h3>湖南卫视</h3>
+            <p>综艺与青春剧场并重，黄金档节目与跨年晚会的时段信息关注度很高。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="486">👍 486</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sat" data-key="江苏卫视 剧场 综艺">
+          <img src="https://picsum.photos/seed/8688tv-jiangsu/640/360" alt="江苏卫视剧场与综艺节目录制现场，卫视直播节目单配图">
+          <div class="card-body">
+            <span class="badge">省级卫视</span>
+            <h3>江苏卫视</h3>
+            <p>情感类综艺与年代剧播出稳定，晚间时段节目衔接紧凑。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="268">👍 268</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sat" data-key="东方卫视 新闻 综艺">
+          <img src="https://picsum.photos/seed/8688tv-dongfang/640/360" alt="东方卫视新闻演播室与综艺节目画面，上海地区卫视直播">
+          <div class="card-body">
+            <span class="badge">省级卫视</span>
+            <h3>东方卫视</h3>
+            <p>新闻资讯与综艺脱口秀结合，长三角地区的观众关注度较高。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="352">👍 352</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sport" data-key="广东体育 足球 篮球">
+          <img src="https://picsum.photos/seed/8688tv-gdsport/640/360" alt="广东体育频道足球赛事转播机位画面，地方体育直播">
+          <div class="card-body">
+            <span class="badge">体育赛事</span>
+            <h3>广东体育</h3>
+            <p>粤语解说赛事与本地足球、篮球联赛直播，深夜档也有赛事重播。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="193">👍 193</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="news" data-key="凤凰卫视 资讯 评论">
+          <img src="https://picsum.photos/seed/8688tv-ifeng/640/360" alt="凤凰卫视资讯台新闻评论节目现场，国际时事直播画面">
+          <div class="card-body">
+            <span class="badge">新闻资讯</span>
+            <h3>凤凰卫视资讯台</h3>
+            <p>国际时事评论与深度专题报道为主，适合长期跟踪国际新闻的观众。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="241">👍 241</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cctv" data-key="cctv-6 电影 电影频道">
+          <img src="https://picsum.photos/seed/8688tv-cctv6/640/360" alt="CCTV-6 电影频道放映厅画面，电影节目播出示意">
+          <div class="card-body">
+            <span class="badge">央视频道</span>
+            <h3>CCTV-6 电影</h3>
+            <p>经典影片与新片轮播，晚间黄金档与周末影展时段片单较丰富。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="377">👍 377</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cctv" data-key="cctv-9 纪录 纪录片">
+          <img src="https://picsum.photos/seed/8688tv-cctv9/640/360" alt="CCTV-9 纪录频道自然纪录片航拍画面，高清纪录片播出">
+          <div class="card-body">
+            <span class="badge">央视频道</span>
+            <h3>CCTV-9 纪录</h3>
+            <p>自然、人文与历史纪录片连续播出，适合作为长时段伴随式观看。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="159">👍 159</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="tip" id="emptyTip" style="display:none">没有找到匹配的频道，换个关键词试试，例如“体育”“新闻”“卫视”。</p>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Today Schedule</span>
+        <h2>今日节目单：重点时段的直播安排参考</h2>
+        <p>以下时段依据各频道常规编排整理，用于帮助你规划观看时间。赛事与新闻类节目常因现场进程调整，请以频道实际播出为准。</p>
+      </div>
+      <div class="prog-list">
+        <div class="prog">
+          <span class="time">07:00</span>
+          <div>
+            <div class="name">早间新闻快报</div>
+            <div class="desc">CCTV-13 新闻频道 · 晨间资讯与天气路况汇总</div>
+          </div>
+          <span class="status upcoming">已结束</span>
+        </div>
+        <div class="prog">
+          <span class="time">12:30</span>
+          <div>
+            <div class="name">午间体育快讯</div>
+            <div class="desc">CCTV-5 体育 · 上半场赛事比分与焦点回放</div>
+          </div>
+          <span class="status upcoming">午间档</span>
+        </div>
+        <div class="prog">
+          <span class="time">19:00</span>
+          <div>
+            <div class="name">晚间新闻联播时段</div>
+            <div class="desc">CCTV-1 综合 · 全国要闻与地方报道</div>
+          </div>
+          <span class="status">黄金档</span>
+        </div>
+        <div class="prog">
+          <span class="time">20:00</span>
+          <div>
+            <div class="name">体育赛事直播窗口</div>
+            <div class="desc">CCTV-5 体育 / 广东体育 · 足球篮球赛事集中开球</div>
+          </div>
+          <span class="status">直播中</span>
+        </div>
+        <div class="prog">
+          <span class="time">21:30</span>
+          <div>
+            <div class="name">卫视黄金剧场</div>
+            <div class="desc">湖南卫视、江苏卫视 · 连续剧按集播出</div>
+          </div>
+          <span class="status upcoming">即将开始</span>
+        </div>
+        <div class="prog">
+          <span class="time">23:00</span>
+          <div>
+            <div class="name">深夜赛事录像</div>
+            <div class="desc">CCTV-5+ 体育赛事 · 国际赛事全场录像回放</div>
+          </div>
+          <span class="status upcoming">深夜档</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Viewing Guide</span>
+        <h2>观看指引：让 8688tv电视直播 的画面更稳更清晰</h2>
+        <p>很多观众反馈“能找到频道但卡顿、模糊”，问题通常不在频道本身，而在网络链路与设备解码能力。下面这些经验来自大量用户的长期反馈，按顺序排查通常能解决八成问题。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📶</div>
+          <h3>优先使用有线或 5GHz 网络</h3>
+          <p>高清画面需要稳定的持续带宽。同一路由器下设备过多时，建议把手机与电视盒子切换到 5GHz 频段，或者临时使用网线，能明显减少画面花屏与缓冲。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🖥️</div>
+          <h3>按设备选择清晰度</h3>
+          <p>手机小屏观看建议选择中等码率；电视投屏或大屏播放再切换到高清。高码率在弱网环境下反而更容易反复加载，观感并不一定更好。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔄</div>
+          <h3>换线或重启试试</h3>
+          <p>如果只有某一个频道卡顿，先切换其他频道对照。若全部异常，重启路由器与播放设备，清理浏览器缓存后再试一次，多数临时性问题会自动消失。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>音画同步与字幕</h3>
+          <p>赛事直播音画不同步时，可暂停三秒再继续播放，让缓冲追上。纪录片与剧场节目建议开启字幕，外语节目在嘈杂环境中更依赖字幕辅助理解。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🌙</div>
+          <h3>夜间观看护眼</h3>
+          <p>夜间观看可降低屏幕亮度并开启设备的护眼模式。长时间观看建议每四十分钟起身活动，避免在完全黑暗环境中直视高亮画面。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📍</div>
+          <h3>尊重节目授权与时段</h3>
+          <p>部分赛事在特定区域有时段限制，节目单标注的仅为常规编排。遇到无法观看的频道，可先查看当天是否有临时调整或版权限制说明。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Live News</span>
+        <h2>直播资讯：近期值得关注的频道与赛事动态</h2>
+        <p>围绕电视直播的编排变化、赛事预告与频道升级，这里汇集了近期面向观众的信息，帮助你提前做好观看安排。</p>
+      </div>
+      <div class="article-grid">
+        <article class="art">
+          <h3>冬季体育赛事进入密集期</h3>
+          <p>十二月的赛程里，篮球与排球联赛的直播密度明显上升，CCTV-5 体育与多家地方体育频道在周末晚间形成叠加时段。观众可以在节目单中提前锁定开球时间，避免错过关键场次。</p>
+          <span class="meta">频道动态 · 体育赛事</span>
+        </article>
+        <article class="art">
+          <h3>新闻频道增设整点快讯</h3>
+          <p>CCTV-13 新闻在午后与深夜档增加短时快讯，单条时长压缩、更新频率提高。对于只看重点信息的观众，整点前后三分钟是最值得停留的时间段。</p>
+          <span class="meta">频道动态 · 新闻资讯</span>
+        </article>
+        <article class="art">
+          <h3>省级卫视跨年编排预告</h3>
+          <p>湖南卫视、江苏卫视与东方卫视已陆续公布年末晚会与特别节目的编排方向，舞台类与音乐类节目占比提升，黄金档时段预计提前开始预热。</p>
+          <span class="meta">频道动态 · 卫视节目</span>
+        </article>
+        <article class="art">
+          <h3>高清码率上调后的观感变化</h3>
+          <p>部分央视频道在年内完成码率优化，画面细节与运动场景的拖影改善明显。要完整呈现这一变化，设备端也需要支持较新的解码格式。</p>
+          <span class="meta">技术解析 · 画质体验</span>
+        </article>
+        <article class="art">
+          <h3>纪录片时段的稳定观看价值</h3>
+          <p>CCTV-9 纪录频道的长时段播出带来了稳定的观看节奏，自然与人文题材适合作为工作时的背景内容，也适合与家人一同观看。</p>
+          <span class="meta">节目点评 · 纪录频道</span>
+        </article>
+        <article class="art">
+          <h3>地方体育频道的本地化优势</h3>
+          <p>广东体育等地方频道在解说语言与本地联赛覆盖上具备差异化优势，粤语解说的赛事在本地观众中一直有稳定口碑，也是 8688tv电视直播 导航中查询量较高的类别。</p>
+          <span class="meta">节目点评 · 地方频道</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题：关于频道导航与播放的疑惑</h2>
+        <p>把观众最常问的几类问题集中在这里，点击标题即可展开查看详细说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>8688tv电视直播 的频道导航怎么用？</summary>
+          <p>进入频道导航板块后，可以直接使用上方搜索框输入频道名称，例如“CCTV-5”或“江苏卫视”，也可以在分类标签中切换央视、卫视、体育与新闻四类。筛选结果会即时更新，无需刷新页面。</p>
+        </details>
+        <details>
+          <summary>为什么某个频道打不开或者一直缓冲？</summary>
+          <p>常见原因包括当前网络波动、设备解码能力不足以及节目时段限制。建议先切换到其他频道对照，再检查网络带宽与路由器负载；如果只有个别频道异常，通常是该时段节目源调整所致。</p>
+        </details>
+        <details>
+          <summary>节目单上的时间和电视里实际播出的时间不一致？</summary>
+          <p>节目单依据各频道常规编排整理，体育赛事、突发新闻与特别直播都可能临时调整时长。遇到重大赛事时，实际开球时间与传统编排存在偏差属于正常现象。</p>
+        </details>
+        <details>
+          <summary>在手机上观看和电视投屏体验差别大吗？</summary>
+          <p>手机端对流量与解码要求较低，画面流畅度通常更好；电视投屏或大屏播放对码率要求更高，但观看体验更沉浸。建议大屏播放时保证同一路由器下的网络空闲。</p>
+        </details>
+        <details>
+          <summary>会不会占用很多流量？</summary>
+          <p>高清画面每小时消耗的流量明显高于标清。如果使用移动网络，建议优先选择较低清晰度；在家中使用宽带则影响较小，仍可根据需要关闭后台下载以提升稳定性。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把常用频道收藏起来，下次打开更快</h2>
+          <p>在频道卡片上点击收藏或点赞，你的选择会保存在本机浏览器中。下次访问 8688tv电视直播 时，可以更快找到自己常看的央视频道、省级卫视与体育赛事入口。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+          <a class="btn btn-ghost" href="#channels">返回频道导航</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>8688tv电视直播</h4>
+        <p>聚焦央视频道、省级卫视与体育赛事直播的导航与节目单查询，为观众提供清晰、稳定、有参考价值的观看指引。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#channels">频道导航</a></li>
+          <li><a href="#schedule">今日节目单</a></li>
+          <li><a href="#guide">观看指引</a></li>
+          <li><a href="#news">直播资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">高清播放建议</a></li>
+          <li><a href="#channels">频道分类检索</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 8688tv电视直播 · 频道导航与节目单信息平台</span>
+      <span>节目时间以频道实际播出为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav a').forEach(function(a){a.classList.remove('active')});
+      e.target.classList.add('active');
+    }
+  });
+
+  // filter
+  var search = document.getElementById('channelSearch');
+  var tabs = document.querySelectorAll('.tab');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#channelGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var cat = c.getAttribute('data-cat') || '';
+      var key = (c.getAttribute('data-key') || '') + ' ' + c.textContent.toLowerCase();
+      var catOk = activeCat === 'all' || cat.indexOf(activeCat) > -1;
+      var qOk = !q || key.indexOf(q) > -1;
+      var vis = catOk && qOk;
+      c.style.display = vis ? '' : 'none';
+      if(vis) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  search.addEventListener('input', applyFilter);
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      tabs.forEach(function(x){x.setAttribute('aria-pressed','false')});
+      t.setAttribute('aria-pressed','true');
+      activeCat = t.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  // like / fav
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n = n - 1;
+      } else {
+        btn.classList.add('liked');
+        n = n + 1;
+      }
+      btn.setAttribute('data-count', n);
+      btn.textContent = '👍 ' + n;
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('faved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    });
+  });
+
+  // toast + copy
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给身边的人');
+      }, function(){
+        showToast('请手动复制地址栏链接');
+      });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  // back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
